@@ -1,0 +1,4 @@
+Variante de base_v3bl_dom2 (10/12/2026) pour les figures de champs de l'article : mêmes maillage, schémas et
+solveur que la série statique de référence (bldom2statfin), mais écriture ASCII sans purge (une écriture par
+seconde simulée), centres de cellules (C) et moyennes temporelles de U, p, p'2 et de la vorticité depuis t = 5 s.
+Les champs sont lus par scripts/figure_champs.py dans l'artefact cas-*.
